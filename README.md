@@ -87,19 +87,13 @@ This section highlights the main insights derived from the data.
 
 This analysis reveals the performance of the business over time. We observed distinct seasonal peaks, particularly in the last quarter of the year, corresponding with holiday shopping. Profit trends largely follow sales, but with higher volatility.
 
-*(You can embed your monthly sales/profit chart here)*
-
 ### 2. Sales and Profit by Category & Sub-Category
 
 Breaking down sales by product hierarchy shows that while the **Technology** category generates high sales and profits, the **Furniture** category, despite significant sales, yields very low profit margins. Within Furniture, `Tables` and `Bookcases` were identified as the least profitable sub-categories.
 
-*(You can embed your category/sub-category chart here)*
-
 ### 3. Sales and Profit by Customer Segment
 
 The `Consumer` segment is the largest contributor to both sales and profit, followed by the `Corporate` segment. The `Home Office` segment, while smallest, shows a healthy profit margin. This suggests that targeted marketing towards the Consumer segment could yield the highest returns.
-
-*(You can embed your customer segment chart here)*
 
 ## 🤝 How to Contribute
 
@@ -112,5 +106,6 @@ Contributions, issues, and feature requests are welcome! If you have suggestions
 5.  Open a Pull Request.
 
 ## 📄 License
+
 
 This project is licensed under the MIT License. See the `LICENSE` file for more details.
